@@ -1,0 +1,14 @@
+C:\Users\ESTUDIANTES\Documents\Santiago\bin\Debug\net9.0\Santiago.exe
+C:\Users\ESTUDIANTES\Documents\Santiago\bin\Debug\net9.0\Santiago.deps.json
+C:\Users\ESTUDIANTES\Documents\Santiago\bin\Debug\net9.0\Santiago.runtimeconfig.json
+C:\Users\ESTUDIANTES\Documents\Santiago\bin\Debug\net9.0\Santiago.dll
+C:\Users\ESTUDIANTES\Documents\Santiago\bin\Debug\net9.0\Santiago.pdb
+C:\Users\ESTUDIANTES\Documents\Santiago\obj\Debug\net9.0\Santiago.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ESTUDIANTES\Documents\Santiago\obj\Debug\net9.0\Santiago.AssemblyInfoInputs.cache
+C:\Users\ESTUDIANTES\Documents\Santiago\obj\Debug\net9.0\Santiago.AssemblyInfo.cs
+C:\Users\ESTUDIANTES\Documents\Santiago\obj\Debug\net9.0\Santiago.csproj.CoreCompileInputs.cache
+C:\Users\ESTUDIANTES\Documents\Santiago\obj\Debug\net9.0\Santiago.dll
+C:\Users\ESTUDIANTES\Documents\Santiago\obj\Debug\net9.0\refint\Santiago.dll
+C:\Users\ESTUDIANTES\Documents\Santiago\obj\Debug\net9.0\Santiago.pdb
+C:\Users\ESTUDIANTES\Documents\Santiago\obj\Debug\net9.0\Santiago.genruntimeconfig.cache
+C:\Users\ESTUDIANTES\Documents\Santiago\obj\Debug\net9.0\ref\Santiago.dll
